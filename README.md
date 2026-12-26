@@ -8,7 +8,7 @@ A simple weather web app. Type any city name and instantly see its current tempe
 
 ## Features
 
-- Search weather by city name (button click or **Enter** key)
+- Search  weather by city name (button click or **Enter** key)
 - Shows city and country, temperature in °C, weather description and icon
 - Shows humidity (%) and wind speed (km/h)
 - **Refresh** button to reload the latest weather for the current city
